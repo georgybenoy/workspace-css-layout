@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webpage Layout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 1. Header -->
+  <header id="home" class="site-header">
+    <div class="container">
+      <h1>Webpage Layout</h1>
+      <p class="subtitle">Understanding how different sections of a webpage are arranged using CSS.</p>
+    </div>
+  </header>
+
+  <!-- 2. Navigation Bar -->
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="container">
+      <ul class="nav-list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- 3. Main Section (Two Columns with Flexbox) -->
+  <main id="about" class="main-section">
+    <div class="container main-layout">
+      <!-- Left Column: Heading, Paragraph & Three CSS Grid Cards -->
+      <section class="content-area" aria-labelledby="main-heading">
+        <h2 id="main-heading">Main Content</h2>
+        <p class="intro-text">
+          A well-structured webpage separates content into clear, logical sections. Using semantic HTML tags
+          alongside CSS Flexbox and Grid makes layouts easy to read, maintain, and adapt across screen sizes.
+        </p>
+
+        <div id="skills" class="cards-grid">
+          <article class="card">
+            <h3>HTML</h3>
+            <p>
+              Defines the semantic structure of the page using clear elements such as header, nav, main, aside, and footer.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>CSS</h3>
+            <p>
+              Styles colors, typography, borders, spacing, and subtle shadows to give each section clear visual hierarchy.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Flexbox</h3>
+            <p>
+              Aligns navigation links cleanly and organizes the main content area and sidebar into two balanced columns.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Right Column: Light Blue Sidebar -->
+      <aside class="sidebar" aria-labelledby="sidebar-heading">
+        <h2 id="sidebar-heading">Layout Concepts</h2>
+        <ul class="concept-list">
+          <li>Semantic HTML5 Tags</li>
+          <li>CSS Box Model</li>
+          <li>Flexbox Two-Column Layout</li>
+          <li>CSS Grid Card Row</li>
+          <li>Consistent Padding &amp; Margins</li>
+          <li>Mobile Responsive Design</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <!-- 4. Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Webpage Layout. Built with HTML5 and CSS3.</p>
+    </div>
+  </footer>
+</body>
+</html>
